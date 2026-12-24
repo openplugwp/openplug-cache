@@ -1,0 +1,35 @@
+/* Only what the shared interface does not have: the plan of the one button, the work under way, the times. */
+.openplug-setup .openplug-steps { display: none; } /* There is only one step. */
+.openplug-cache-plan { margin: 16px 0 16px 16px; }
+.openplug-cache-plan li { margin-bottom: 8px; }
+.openplug .openplug-action { display: flex; flex-wrap: wrap; gap: 8px; }
+.openplug-cache-in { padding: 0 24px 24px; }
+.openplug-cache-in > :first-child { margin-top: 0; }
+.openplug-cache-in > form + .description { margin-top: 12px; }
+.openplug-cache-in > .openplug-cache-job { padding: 0; }
+.openplug-cache-job { padding: 0 24px 24px; }
+.openplug-cache-job > p { font-size: 14px; }
+.openplug-cache-more { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.openplug-cache-left { margin: 8px 0 16px 16px; list-style: disc; overflow-wrap: anywhere; }
+.openplug-cache-line { overflow-wrap: anywhere; }
+.openplug .openplug-cache-times { display: grid; gap: 16px; margin: 0 0 16px; }
+.openplug-cache-times li { margin: 0; }
+.openplug-cache-times p { margin: 4px 0 0; color: var(--op-soft); }
+.openplug-cache-time { display: grid; grid-template-columns: 120px minmax(0, 1fr) 110px; align-items: center; gap: 12px; margin-top: 8px; }
+.openplug-cache-time i { height: 12px; border-radius: 4px; background: #a7aaad; }
+.openplug-cache-time.is-ready i { background: var(--op-accent); }
+.openplug-cache-time strong { text-align: end; white-space: nowrap; font-variant-numeric: tabular-nums; }
+ul.openplug-cache-gains { margin: 0; padding: 0 24px 8px; }
+.openplug-cache-gains li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-content: center; margin: 0; padding: 16px 0; border-top: 1px solid var(--op-line); }
+.openplug-cache-gains li > * { grid-column: 1; }
+.openplug-cache-gains h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 14px; }
+.openplug-cache-gains p { max-width: 75ch; margin: 4px 0 0; }
+.openplug-cache-gains .openplug-cache-more { grid-column: 2; grid-row: 1 / span 6; align-self: center; margin: 0; }
+@media (max-width: 782px) {
+	ul.openplug-cache-gains { padding-inline: 16px; }
+	.openplug-cache-gains .openplug-cache-more { grid-column: 1; grid-row: auto; margin-top: 12px; }
+	.openplug .openplug-action > *, .openplug .openplug-action form .button { width: 100%; text-align: center; }
+	.openplug-cache-in, .openplug-cache-job { padding-inline: 16px; }
+	.openplug-cache-time { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; }
+	.openplug-cache-time i { grid-row: 2; grid-column: 1 / -1; }
+}
