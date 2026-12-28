@@ -4,7 +4,7 @@ Tags: cache, page cache, speed
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -66,16 +66,6 @@ It starts turned off. When you turn it on, it adds the file wp-content/advanced-
 
 == Frequently Asked Questions ==
 
-= Does it contact other servers? =
-
-Only after a choice of yours, in three cases.
-
-* You press the button that copies the fonts: your server downloads them once from fonts.googleapis.com and fonts.gstatic.com, two addresses of Google. The request does not say which site it is for. Google sees the address of the server. Its [privacy policy](https://policies.google.com/privacy) and [terms](https://policies.google.com/terms) apply.
-* You try or switch on "Videos and maps on click": your server asks once for the cover of each video to i.ytimg.com (Google, as above) or to vimeo.com and i.vimeocdn.com (Vimeo: [privacy policy](https://vimeo.com/privacy), [terms](https://vimeo.com/terms)). It sends the number of the video, and not which site it is for.
-* You connect Cloudflare with a key: when something changes, your server tells api.cloudflare.com which pages to clear, or to clear them all. Its [privacy policy](https://www.cloudflare.com/privacypolicy/) and [terms](https://www.cloudflare.com/terms/) apply.
-
-Everything else stays on your site: to make copies in advance, to time the pages and to check them, it visits your own pages.
-
 = Can I use it with another cache plugin? =
 
 No. If another plugin already keeps the pages, OPSpeed says so and stays off. Once the other one is gone, open its page and it starts.
@@ -92,7 +82,21 @@ Open OpenPlugWP, Speed and press "Switch off" next to it: the pages load as they
 
 If "Chats, ads and statistics start later" is on, who leaves within ten seconds without moving is not counted. Switch it off to count everybody.
 
+== External services ==
+
+None, until you make one of these three choices.
+
+* You press the button that copies the fonts: your server downloads them once from fonts.googleapis.com and fonts.gstatic.com, two addresses of Google. The request does not say which site it is for. Google sees the address of the server. Its [privacy policy](https://policies.google.com/privacy) and [terms](https://policies.google.com/terms) apply.
+* You try or switch on "Videos and maps on click": your server asks once for the cover of each video to i.ytimg.com (Google, as above) or to vimeo.com and i.vimeocdn.com (Vimeo: [privacy policy](https://vimeo.com/privacy), [terms](https://vimeo.com/terms)). It sends the number of the video, and not which site it is for.
+* You connect Cloudflare with a key: when something changes, your server tells api.cloudflare.com which pages to clear, or to clear them all. Its [privacy policy](https://www.cloudflare.com/privacypolicy/) and [terms](https://www.cloudflare.com/terms/) apply.
+
+Everything else stays on your site: to make copies in advance, to time the pages and to check them, it visits your own pages.
+
 == Changelog ==
+
+= 1.0.1 =
+* Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.
+* Its description lists the other services it can contact, what they receive and when.
 
 = 1.0.0 =
 * First public version.

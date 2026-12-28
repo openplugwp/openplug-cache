@@ -293,6 +293,7 @@ function render_cloudflare() {
 			return;
 		}
 	}
+	// phpcs:ignore PluginCheck.CodeAnalysis.Offloading.OffloadedContent -- A link to press: nothing is loaded from there.
 	echo '<ol class="openplug-cache-plan"><li><a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Open “API Tokens” at Cloudflare', 'openplug-cache' ) . '<span class="screen-reader-text"> ' . esc_html__( '(opens in a new tab)', 'openplug-cache' ) . '</span></a>. ' . esc_html__( 'Press “Create Token”, then “Create Custom Token”.', 'openplug-cache' ) . '</li><li>' . esc_html__( 'Give it two permissions: “Zone, Cache Purge, Purge” and “Zone, Zone, Read”. It can do nothing else.', 'openplug-cache' ) . '</li><li>' . esc_html__( 'Create it, copy the key and paste it here.', 'openplug-cache' ) . '</li></ol>';
 	settings()->open_form( 'openplug_cache_cloudflare' );
 	echo '<input type="hidden" name="what" value="connect"><p><label for="openplug-cache-token"><strong>' . esc_html__( 'Key', 'openplug-cache' ) . '</strong></label><br><input type="password" id="openplug-cache-token" name="token" class="regular-text" autocomplete="off" spellcheck="false" required></p><p><button type="submit" class="button button-primary">' . esc_html__( 'Connect Cloudflare', 'openplug-cache' ) . '</button></p><p class="description">' . esc_html__( 'To try the key we clear its copies once. Your server sends Cloudflare the addresses of the pages that change, and nothing about your visitors.', 'openplug-cache' ) . '</p></form></div>';

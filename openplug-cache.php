@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       OPSpeed
  * Description:       Keeps ready-made copies of your pages, so visitors get them without waiting for WordPress.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            OpenPlugWP
@@ -18,7 +18,7 @@ namespace OpenPlug\Cache;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 require_once __DIR__ . '/includes/suite.php';
 require_once __DIR__ . '/includes/actions.php';
