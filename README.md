@@ -64,6 +64,7 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
   - `api.cloudflare.com`, when a page changes, if you connect Cloudflare. It receives the addresses of the pages, or the request to clear them all.
 - For everything else it visits your own pages.
 - Deleting the plugin removes all of this, `advanced-cache.php` and the line in `wp-config.php` included.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 
